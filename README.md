@@ -24,11 +24,6 @@ Program to implement the SVM For Spam Mail Detection..
 Developed by: CALWIN SAM B
 RegisterNumber:  212225220018
 */
-/*
-Program to implement the SVM For Spam Mail Detection..
-Developed by: E.PRIYADHARSHINI
-RegisterNumber:25014488
-*/
 
 python
 import pandas as pd
